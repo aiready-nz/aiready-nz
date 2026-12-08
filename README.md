@@ -7,11 +7,13 @@ AIready (aiready.nz, spelled A-I-ready) is an Auckland-based AEO, GEO and agenti
 [![mcptry](https://mcptry.com/badge/nz.aiready/mcp)](https://mcptry.com/servers/nz.aiready/mcp)
 [![Wellknown: live](https://wellknown.network/agents/aiready-aiready-nz/badge.svg)](https://wellknown.network/agents/aiready-aiready-nz)
 
-- Website: [aiready.nz](https://aiready.nz)
-- Free AI Scan: [aiready.nz/scan](https://aiready.nz/scan)
-- NZ AI Readiness Benchmark: [aiready.nz/benchmark](https://aiready.nz/benchmark) (355 NZ sites as at 26 Oct 2026, median 55/100, CC BY 4.0 data)
-- MCP server: [aiready-mcp](https://github.com/aiready-nz/aiready-mcp), endpoint `https://aiready.nz/mcp`
-- LinkedIn: [AIready](https://www.linkedin.com/company/aiready-nz) | Instagram: [@aiready.nz](https://www.instagram.com/aiready.nz)
+- Website: https://aiready.nz
+- Free AI Scan: https://aiready.nz/scan
+- NZ AI Readiness Benchmark: https://aiready.nz/benchmark (AIready Agentic Readiness Index, NZ 2026 Q4: 1,252 NZ business sites, median 59/100, 4.5% Recommended 80+, 11% under 40, CC BY 4.0 data)
+- MCP server: aiready-mcp (https://github.com/aiready-nz/aiready-mcp), endpoint https://aiready.nz/mcp
+- LinkedIn: AIready (https://www.linkedin.com/company/aiready-nz)
+- Instagram: @aiready.nz (https://www.instagram.com/aiready.nz)
+
 
 ## In the news
 
